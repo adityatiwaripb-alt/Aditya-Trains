@@ -1,0 +1,6 @@
+{
+  "name": "WAP-7 Rail Simulator & Alpine Plow",
+  "description": "Realistic 3D Indian Railways WAP-7 locomotive simulator with LHB coaches, cab controls, and station announcements, plus a cozy 3D isometric mountain town snow-plowing game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
